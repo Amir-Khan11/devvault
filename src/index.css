@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-vault-dark text-gray-200 overflow-hidden font-sans antialiased;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-vault-border2 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-vault-muted; }
+
+  /* Selection */
+  ::selection { @apply bg-vault-accent/30 text-white; }
+}
+
+@layer components {
+  .kbd {
+    @apply text-[10px] font-mono text-gray-500 px-1.5 py-0.5 rounded bg-vault-subtle border border-vault-border2 leading-none;
+  }
+
+  .doc-type-note { @apply text-vault-note; }
+  .doc-type-snippet { @apply text-vault-snippet; }
+  .doc-type-journal { @apply text-vault-journal; }
+
+  .sidebar-item {
+    @apply w-full flex items-center gap-3 px-3 py-2 rounded-lg transition-all duration-100 text-sm;
+  }
+
+  .sidebar-item-inactive {
+    @apply text-gray-500 hover:text-gray-300 hover:bg-vault-subtle;
+  }
+
+  .sidebar-item-active {
+    @apply bg-vault-accent/10 text-vault-accent font-medium;
+  }
+
+  .card {
+    @apply bg-vault-panel border border-vault-border rounded-xl;
+  }
+
+  .btn-primary {
+    @apply flex items-center gap-2 bg-vault-accent hover:bg-vault-accent/90 active:bg-vault-accent-dim text-white px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-100;
+  }
+
+  .btn-ghost {
+    @apply flex items-center gap-2 text-gray-400 hover:text-gray-200 hover:bg-vault-subtle p-1.5 rounded-lg transition-all duration-100;
+  }
+}
+
+/* vis-network */
+.vis-network { width: 100%; height: 100%; }
+
+/* Editor focus */
+.editor-focus { @apply focus:outline-none; }
+
+/* Prose-style rendered markdown */
+.markdown-body { @apply text-gray-300 leading-7; }
+.markdown-body p { @apply mb-4; }
+.markdown-body h1 { @apply text-3xl font-bold mt-8 mb-4 text-gray-100 border-b border-vault-border pb-2; }
+.markdown-body h2 { @apply text-2xl font-bold mt-6 mb-3 text-gray-100; }
+.markdown-body h3 { @apply text-xl font-semibold mt-5 mb-2 text-gray-200; }
+.markdown-body ul { @apply list-disc pl-6 mb-4 space-y-1; }
+.markdown-body ol { @apply list-decimal pl-6 mb-4 space-y-1; }
+.markdown-body a { @apply text-vault-accent hover:underline; }
+.markdown-body blockquote { @apply border-l-4 border-vault-accent pl-4 italic text-gray-400 bg-vault-accent/5 py-1 mb-4 rounded-r; }
