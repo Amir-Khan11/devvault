@@ -23,7 +23,7 @@ Offline-first developer knowledge vault.
 ## Installation
 
 ```bash
-git clone https://github.com/your-repo/devvault.git
+git clone https://github.com/Amir-Khan11/devvault.git
 cd devvault
 npm install
 npm run dev
